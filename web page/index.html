@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Oraib — My Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="logo">OA</div>
+                <div class="brand-text">
+                    <h1>Oraib Ahmed</h1>
+                    <p class="subtitle">Mobile Developer & UI/UX Designer</p>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="about" class="hero-section">
+        <div class="container hero-inner">
+            <div class="hero-card reveal">
+                <h2>Hello — I'm <span class="accent">Oraib</span></h2>
+                <p class="lead">A Smart Devices Computing student who designs and develops mobile apps with a focus on
+                    beautiful UI and smooth UX. Explore my projects below.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn primary">See My Projects</a>
+                    <a href="#contact" class="btn ghost">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title reveal">My Applications</h2>
+            <p class="section-sub reveal delay-1">A selection of mobile apps I've designed and built with a short
+                description for each.</p>
+
+            <div class="grid apps-grid">
+                <!-- Coffee Shop -->
+                <article class="app-card reveal delay-2">
+                    <div class="card-media">
+                        <div class="icon-circle"><i class="fa-solid fa-mug-saucer"></i></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Coffee Shop</h3>
+                        <p class="muted">Sleek ordering app for coffee lovers with menu browsing and customization.</p>
+                        <p class="tag"><strong>Goal:</strong> Simplify ordering and pickup experience.</p>
+                    </div>
+                </article>
+
+                <!-- Weather App -->
+                <article class="app-card reveal delay-3">
+                    <div class="card-media">
+                        <div class="icon-circle"><i class="fa-solid fa-cloud-sun"></i></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Weather App</h3>
+                        <p class="muted">Minimal weather UI with animated weather icons and daily/hourly forecasts.</p>
+                        <p class="tag"><strong>Goal:</strong> Provide clear, quick weather information.</p>
+                    </div>
+                </article>
+
+                <!-- Food App -->
+                <article class="app-card reveal delay-4">
+                    <div class="card-media">
+                        <div class="icon-circle"><i class="fa-solid fa-bag-shopping"></i></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Food Delivery App</h3>
+                        <p class="muted">Restaurant listings, menus, cart, and order tracking in an easy flow.</p>
+                        <p class="tag"><strong>Goal:</strong> Make ordering and discovering food effortless.</p>
+                    </div>
+                </article>
+
+                <!-- Music Player -->
+                <article class="app-card reveal delay-5">
+                    <div class="card-media">
+                        <div class="icon-circle"><i class="fa-solid fa-music"></i></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Music Player</h3>
+                        <p class="muted">Feature-rich player with playlists, album view, and waveform visualizer.</p>
+                        <p class="tag"><strong>Goal:</strong> Attractive visuals with smooth playback.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title reveal">Skills</h2>
+            <p class="section-sub reveal delay-1">Technical skills and tools I work with.</p>
+
+            <div class="skills-grid reveal delay-2">
+                <div class="skill">
+                    <p>Kotlin / Android Studio</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:90%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>HTML, CSS, JavaScript</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:85%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>PHP / MySQL</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:75%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>UI/UX Design (Figma)</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:95%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title reveal">Contact</h2>
+            <p class="reveal delay-1">Reach out via the links below.</p>
+            <div class="contact-row reveal delay-2">
+                <a class="contact-pill" href="mailto:oraib@example.com"><i class="fa-regular fa-envelope"></i>
+                    oraib@example.com</a>
+                <a class="contact-pill" href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i>
+                    GitHub</a>
+                <a class="contact-pill" href="https://linkedin.com" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small>© 2025 Oraib Ahmed — Designed with ♥</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
